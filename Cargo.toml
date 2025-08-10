@@ -1,0 +1,15 @@
+[package]
+name = "rust-serverless"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "user-id"
+path = "api/user/[id].rs"
+
+[dependencies]
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = { version = "1.0.142", features = ["raw_value"] }
+tokio = { version = "1.47.1", features = ["macros"] }
+url = "2.5.4"
+vercel_runtime = "1.1.6"
